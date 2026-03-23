@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Abstract renewal badge">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9333ea" />
+      <stop offset="100%" stop-color="#6d28d9" />
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="24" fill="url(#grad)" />
+  <circle cx="320" cy="180" r="110" fill="#ffffff" opacity="0.15" />
+  <rect x="220" y="130" width="200" height="120" rx="14" fill="#ffffff" opacity="0.2" />
+  <rect x="260" y="150" width="120" height="80" rx="8" fill="#ffffff" />
+</svg>

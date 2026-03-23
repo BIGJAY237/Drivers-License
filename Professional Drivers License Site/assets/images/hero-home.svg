@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 720" role="img" aria-label="Abstract highway landscape">
+  <defs>
+    <linearGradient id="sky" gradientTransform="rotate(110)">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="60%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+    <linearGradient id="road" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#475569" />
+      <stop offset="50%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <radialGradient id="flare" cx="70%" cy="20%" r="40%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.8" />
+      <stop offset="70%" stop-color="#0f172a" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1080" height="720" fill="url(#sky)" />
+  <rect x="120" y="400" width="840" height="300" rx="180" fill="url(#road)" transform="skewY(-6)" />
+  <rect x="400" y="420" width="280" height="260" fill="url(#flare)" />
+  <circle cx="200" cy="220" r="90" fill="#64748b" opacity="0.4" />
+  <circle cx="740" cy="140" r="60" fill="#38bdf8" opacity="0.3" />
+</svg>

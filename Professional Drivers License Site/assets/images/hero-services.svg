@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 720" role="img" aria-label="Abstract civic building background">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e0f2fe" />
+      <stop offset="100%" stop-color="#bfdbfe" />
+    </linearGradient>
+    <linearGradient id="building" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="720" fill="url(#sky)" />
+  <rect x="140" y="240" width="220" height="360" rx="24" fill="url(#building)" />
+  <rect x="420" y="200" width="280" height="400" rx="26" fill="#0f172a" opacity="0.9" />
+  <rect x="740" y="280" width="180" height="320" rx="20" fill="#1e293b" />
+  <circle cx="320" cy="140" r="70" fill="#38bdf8" opacity="0.5" />
+  <rect x="520" y="80" width="360" height="180" rx="90" fill="#0ea5e9" opacity="0.3" />
+</svg>

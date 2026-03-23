@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Abstract replacement shield">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f97316" />
+      <stop offset="100%" stop-color="#ea580c" />
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="24" fill="url(#grad)" />
+  <path d="M320 60 L420 120 L420 260 L320 300 L220 260 L220 120 Z" fill="#ffffff" opacity="0.15" />
+  <path d="M320 140 L380 180 L340 260 L280 180 Z" fill="#ffffff" opacity="0.6" />
+  <circle cx="320" cy="210" r="40" fill="#ffffff" />
+</svg>

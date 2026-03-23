@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 720" role="img" aria-label="Abstract traffic signs">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e1b4b" />
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="720" fill="url(#bg)" />
+  <circle cx="220" cy="200" r="120" fill="#fb7185" />
+  <circle cx="820" cy="220" r="90" fill="#facc15" />
+  <rect x="360" y="360" width="360" height="280" rx="40" fill="#0ea5e9" opacity="0.8" />
+  <path d="M 320 460 h 440 l -80 140 h -280 z" fill="#f97316" opacity="0.6" />
+  <circle cx="560" cy="160" r="40" fill="#22d3ee" opacity="0.8" />
+</svg>

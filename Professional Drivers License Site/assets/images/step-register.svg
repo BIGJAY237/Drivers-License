@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Abstract registration scene">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#0ea5e9" />
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="24" fill="url(#grad)" />
+  <rect x="120" y="60" width="400" height="240" rx="28" fill="#ffffff" opacity="0.2" />
+  <rect x="240" y="120" width="160" height="24" rx="12" fill="#ffffff" />
+  <rect x="220" y="170" width="200" height="28" rx="14" fill="#ffffff" opacity="0.8" />
+  <circle cx="520" cy="80" r="30" fill="#fb7185" />
+</svg>

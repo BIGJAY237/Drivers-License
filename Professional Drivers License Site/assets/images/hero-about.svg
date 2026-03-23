@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 720" role="img" aria-label="Abstract collaboration illustration">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.9" />
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#0ea5e9" />
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="720" fill="url(#bg)" />
+  <circle cx="200" cy="200" r="140" fill="#1e293b" />
+  <circle cx="900" cy="140" r="80" fill="#0ea5e9" opacity="0.6" />
+  <rect x="260" y="280" width="560" height="320" rx="40" fill="url(#glow)" opacity="0.5" />
+  <circle cx="520" cy="360" r="80" fill="#38bdf8" />
+  <circle cx="420" cy="520" r="120" fill="#0f172a" stroke="#38bdf8" stroke-width="6" />
+</svg>

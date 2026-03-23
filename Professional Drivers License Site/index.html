@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Professional Drivers License Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="site-header">
+      <div class="container header-inner">
+        <button class="logo-button" data-target="home">
+          <svg class="logo-icon" viewBox="0 0 48 48" role="img" aria-hidden="true">
+            <defs>
+              <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#2563eb" />
+                <stop offset="100%" stop-color="#1d4ed8" />
+              </linearGradient>
+            </defs>
+            <rect x="4" y="6" width="40" height="36" rx="10" fill="url(#logoGrad)" />
+            <path d="M12 14h12v6H12zM12 26h24v6H12z" fill="#fff" />
+          </svg>
+          <div class="logo-text">
+            <strong>Department of Motor Vehicles</strong>
+            <small>License Services Portal</small>
+          </div>
+        </button>
+        <nav class="nav-links">
+          <button type="button" class="nav-link" data-page="home">Home</button>
+          <button type="button" class="nav-link" data-page="services">Services</button>
+          <button type="button" class="nav-link" data-page="theory-test">Theory Test</button>
+          <button type="button" class="nav-link" data-page="application">Apply Now</button>
+          <button type="button" class="nav-link" data-page="about">About</button>
+        </nav>
+        <div class="header-cta">
+          <button type="button" class="btn btn-solid" data-target="application">Get Started</button>
+          <button type="button" class="mobile-menu-toggle" aria-label="Toggle navigation menu">
+            <span class="line"></span>
+            <span class="line"></span>
+            <span class="line"></span>
+          </button>
+        </div>
+      </div>
+      <div class="mobile-menu">
+        <button type="button" class="mobile-link" data-page="home">Home</button>
+        <button type="button" class="mobile-link" data-page="services">Services</button>
+        <button type="button" class="mobile-link" data-page="theory-test">Theory Test</button>
+        <button type="button" class="mobile-link" data-page="application">Apply Now</button>
+        <button type="button" class="mobile-link" data-page="about">About</button>
+      </div>
+    </header>
+    <main>
+      <section id="home-page" class="page-section active" data-page="home">
+        <div class="hero hero-home">
+          <div class="hero__overlay"></div>
+          <div class="container hero__content">
+            <div class="hero__tag">Official Government Portal</div>
+            <h1>Fast & Trusted<br>Driver's License Services</h1>
+            <p>
+              Apply for your driver's license, renew online, or practice for your theory test. Simple, secure, and efficient government services at your fingertips.
+            </p>
+            <div class="hero__actions">
+              <button type="button" class="btn btn-solid" data-target="application">Start Application</button>
+              <button type="button" class="btn btn-outline" data-target="theory-test">Take Mock Test</button>
+            </div>
+            <div class="hero__stats">
+              <div>
+                <strong>500K+</strong>
+                <span>Applications</span>
+              </div>
+              <div>
+                <strong>4.9/5</strong>
+                <span>Rating</span>
+              </div>
+              <div>
+                <strong>24/7</strong>
+                <span>Support</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <section class="section-block">
+          <div class="container">
+            <div class="section-heading">
+              <h2>Services We Offer</h2>
+              <p>Comprehensive license services designed for your convenience.</p>
+            </div>
+            <div class="service-grid">
+              <article class="service-card">
+                <img src="assets/images/service-apply.svg" alt="Apply for new license">
+                <div class="service-card__body">
+                  <div class="service-card__icon">
+                    <svg viewBox="0 0 20 20"><path d="M4 4h12v12H4z" fill="none" stroke="#2563eb" stroke-width="2"></path></svg>
+                  </div>
+                  <h3>Apply for New License</h3>
+                  <p>Complete your application online with our streamlined process.</p>
+                  <button type="button" class="text-link" data-target="services">Learn more ?</button>
+                </div>
+              </article>
+              <article class="service-card">
+                <img src="assets/images/service-renew.svg" alt="Renew license">
+                <div class="service-card__body">
+                  <div class="service-card__icon">
+                    <svg viewBox="0 0 20 20"><path d="M5 4l5 5l5-5M5 12l5-5l5 5" stroke="#1d4ed8" stroke-width="2" fill="none"></path></svg>
+                  </div>
+                  <h3>Renew License</h3>
+                  <p>Quick and easy renewal process for existing license holders.</p>
+                  <button type="button" class="text-link" data-target="services">Learn more ?</button>
+                </div>
+              </article>
+              <article class="service-card">
+                <img src="assets/images/service-replace.svg" alt="Replace lost license">
+                <div class="service-card__body">
+                  <div class="service-card__icon">
+                    <svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="8" fill="#f97316"></circle><path d="M7 10l2 2l4-4" stroke="#fff" stroke-width="2" fill="none"></path></svg>
+                  </div>
+                  <h3>Replace Lost License</h3>
+                  <p>Report and replace your lost or damaged license in minutes.</p>
+                  <button type="button" class="text-link" data-target="services">Learn more ?</button>
+                </div>
+              </article>
+              <article class="service-card">
+                <img src="assets/images/service-theory.svg" alt="Theory test prep">
+                <div class="service-card__body">
+                  <div class="service-card__icon">
+                    <svg viewBox="0 0 20 20"><path d="M5 4h10v12H5z" fill="none" stroke="#16a34a" stroke-width="2"></path><path d="M7 7h6M7 10h6" stroke="#16a34a" stroke-width="2"></path></svg>
+                  </div>
+                  <h3>Theory Test Prep</h3>
+                  <p>Practice with official test questions and study materials.</p>
+                  <button type="button" class="text-link" data-target="theory-test">Learn more ?</button>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section-block section--alt">
+          <div class="container">
+            <div class="section-heading">
+              <h2>How It Works</h2>
+              <p>Three simple steps to get your driver's license.</p>
+            </div>
+            <div class="steps-grid">
+              <article class="step-card">
+                <img src="assets/images/step-register.svg" alt="Register">
+                <div class="step-card__body">
+                  <span class="step-number">01</span>
+                  <h3>Register</h3>
+                  <p>Create your account and verify your identity.</p>
+                </div>
+              </article>
+              <article class="step-card">
+                <img src="assets/images/service-apply.svg" alt="Submit documents">
+                <div class="step-card__body">
+                  <span class="step-number">02</span>
+                  <h3>Submit Documents</h3>
+                  <p>Upload required documents securely.</p>
+                </div>
+              </article>
+              <article class="step-card">
+                <img src="assets/images/step-approved.svg" alt="Get approved">
+                <div class="step-card__body">
+                  <span class="step-number">03</span>
+                  <h3>Get Approved</h3>
+                  <p>Receive your license within 7-10 business days.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section-block">
+          <div class="container">
+            <div class="section-heading">
+              <h2>What Our Users Say</h2>
+              <p>Trusted by thousands of drivers across the country.</p>
+            </div>
+            <div class="testimonial-grid">
+              <article class="testimonial-card">
+                <img src="assets/images/step-register.svg" alt="Sarah Johnson">
+                <div>
+                  <div class="stars">?????</div>
+                  <p>"The online application process was incredibly smooth. I got my license in just 8 days!"</p>
+                  <strong>Sarah Johnson</strong>
+                  <span>New Driver</span>
+                </div>
+              </article>
+              <article class="testimonial-card">
+                <img src="assets/images/service-replace.svg" alt="Michael Chen">
+                <div>
+                  <div class="stars">?????</div>
+                  <p>"Renewed my license from home in under 10 minutes. The system is very user-friendly."</p>
+                  <strong>Michael Chen</strong>
+                  <span>License Renewal</span>
+                </div>
+              </article>
+              <article class="testimonial-card">
+                <img src="assets/images/service-theory.svg" alt="Emily Rodriguez">
+                <div>
+                  <div class="stars">?????</div>
+                  <p>"The practice tests helped me pass on my first try. Highly recommend this service."</p>
+                  <strong>Emily Rodriguez</strong>
+                  <span>Theory Test</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="cta">
+          <div class="container cta__content">
+            <div>
+              <h2>Ready to Get Started?</h2>
+              <p>Begin your driver's license application today and join thousands of satisfied users.</p>
+            </div>
+            <div class="hero__actions">
+              <button type="button" class="btn btn-solid" data-target="application">Start Application</button>
+              <button type="button" class="btn btn-outline" data-target="about">Contact Us</button>
+            </div>
+          </div>
+        </section>
+      </section>
+      <section id="services-page" class="page-section" data-page="services">
+        <div class="hero hero-services">
+          <div class="hero__overlay"></div>
+          <div class="container hero__content">
+            <div class="hero__tag">Our Services</div>
+            <h1>Everything You Need for Your Driver's License</h1>
+            <p>From first-time applications to renewals and replacements, we provide comprehensive services to meet all your licensing needs.</p>
+          </div>
+        </div>
+        <section class="section-block">
+          <div class="container">
+            <div class="service-grid service-grid--large">
+              <article class="service-card service-card--full">
+                <img src="assets/images/service-apply.svg" alt="Apply for new license">
+                <div class="service-card__body">
+                  <h3>Apply for New License</h3>
+                  <p>Start your journey as a licensed driver with our comprehensive application process.</p>
+                  <ul>
+                    <li>Online application form</li>
+                    <li>Document verification</li>
+                    <li>Schedule driving test</li>
+                    <li>Track application status</li>
+                  </ul>
+                  <button type="button" class="btn btn-solid" data-target="application">Begin Application</button>
+                </div>
+              </article>
+              <article class="service-card service-card--full">
+                <img src="assets/images/service-renew.svg" alt="Renew license">
+                <div class="service-card__body">
+                  <h3>Renew License</h3>
+                  <p>Keep your driving privileges current with our quick and easy renewal service.</p>
+                  <ul>
+                    <li>Online renewal process</li>
+                    <li>Instant confirmation</li>
+                    <li>Digital copy available</li>
+                    <li>Home delivery option</li>
+                  </ul>
+                  <button type="button" class="btn btn-solid" data-target="application">Renew Now</button>
+                </div>
+              </article>
+              <article class="service-card service-card--full">
+                <img src="assets/images/service-replace.svg" alt="Replace license">
+                <div class="service-card__body">
+                  <h3>Replace Lost License</h3>
+                  <p>Lost or damaged your license? Get a replacement quickly and securely.</p>
+                  <ul>
+                    <li>Report lost license</li>
+                    <li>Identity verification</li>
+                    <li>Expedited processing</li>
+                    <li>Track replacement status</li>
+                  </ul>
+                  <button type="button" class="btn btn-solid" data-target="application">Request Replacement</button>
+                </div>
+              </article>
+              <article class="service-card service-card--full">
+                <img src="assets/images/service-theory.svg" alt="Theory test practice">
+                <div class="service-card__body">
+                  <h3>Practice Theory Test</h3>
+                  <p>Prepare for your driving theory exam with our comprehensive practice tests.</p>
+                  <ul>
+                    <li>Official test questions</li>
+                    <li>Detailed explanations</li>
+                    <li>Progress tracking</li>
+                    <li>Unlimited practice tests</li>
+                  </ul>
+                  <button type="button" class="btn btn-solid" data-target="theory-test">Start Practice</button>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+        <section class="section-block section--alt">
+          <div class="container info-grid">
+            <article class="info-card">
+              <h3>Fast Processing</h3>
+              <p>Most applications are processed within 7-10 business days with expedited options available.</p>
+            </article>
+            <article class="info-card">
+              <h3>Secure & Reliable</h3>
+              <p>Your personal information is protected with bank-level encryption and security measures.</p>
+            </article>
+            <article class="info-card">
+              <h3>24/7 Support</h3>
+              <p>Our support team is available around the clock to assist you with any questions.</p>
+            </article>
+          </div>
+        </section>
+      </section>
+      <section id="theory-test-page" class="page-section" data-page="theory-test">
+        <div class="hero hero-theory">
+          <div class="hero__overlay"></div>
+          <div class="container hero__content">
+            <div class="hero__tag">Theory Test</div>
+            <h1>Practice Theory Test</h1>
+            <p>Test your knowledge with official practice questions. Get instant feedback and track your progress.</p>
+            <div class="hero__stats hero__stats--alt">
+              <div><strong>5</strong><span>Questions</span></div>
+              <div><strong>30</strong><span>Minutes</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="container theory-layout">
+          <div class="theory-sidebar">
+            <h3>Test Progress</h3>
+            <div class="question-grid" data-question-grid></div>
+            <div class="progress-summary">
+              <div>Answered <strong data-answered>0</strong>/5</div>
+              <div>Score <strong data-score>0</strong></div>
+              <div class="timer">Time Left: <span data-timer>30:00</span></div>
+            </div>
+          </div>
+          <div class="theory-content">
+            <div class="theory-card">
+              <div class="question-header">
+                <span data-question-label>Question 1 of 5</span>
+                <span class="timer" data-timer-hero>30:00</span>
+              </div>
+              <h3 data-question-text></h3>
+              <div class="question-options" data-options></div>
+              <div class="question-result hidden" data-result>
+                <p data-explanation></p>
+              </div>
+              <div class="theory-actions">
+                <button type="button" class="btn btn-solid" data-action="submit">Submit Answer</button>
+                <button type="button" class="btn btn-solid hidden" data-action="next">Next Question</button>
+              </div>
+            </div>
+            <div class="theory-result hidden" data-final>
+              <div class="result-card">
+                <div class="result-icon" data-result-icon></div>
+                <h3 data-result-title></h3>
+                <p data-result-copy></p>
+                <div class="result-score"><span data-result-score></span>/5 Correct</div>
+                <button type="button" class="btn btn-outline" data-action="restart">Retake Test</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="application-page" class="page-section" data-page="application">
+        <div class="container application-page">
+          <div class="section-heading">
+            <h2>Driver's License Application</h2>
+            <p>Complete the multi-step application with ease.</p>
+          </div>
+          <div class="application-progress" data-progress>
+            <div class="step-point" data-step-point="1"><span>1</span><div>Personal Info</div></div>
+            <div class="connector"></div>
+            <div class="step-point" data-step-point="2"><span>2</span><div>Address</div></div>
+            <div class="connector"></div>
+            <div class="step-point" data-step-point="3"><span>3</span><div>License</div></div>
+            <div class="connector"></div>
+            <div class="step-point" data-step-point="4"><span>4</span><div>Documents</div></div>
+            <div class="connector"></div>
+            <div class="step-point" data-step-point="5"><span>5</span><div>Review</div></div>
+          </div>
+          <div class="application-card">
+            <form id="application-form" class="step-form">
+              <div class="step-pane" data-step="1">
+                <div class="form-grid">
+                  <label>
+                    <span>First Name *</span>
+                    <input type="text" data-field="firstName" placeholder="Enter first name" required>
+                  </label>
+                  <label>
+                    <span>Last Name *</span>
+                    <input type="text" data-field="lastName" placeholder="Enter last name" required>
+                  </label>
+                </div>
+                <div class="form-grid">
+                  <label>
+                    <span>Date of Birth *</span>
+                    <input type="date" data-field="dateOfBirth" required>
+                  </label>
+                  <label>
+                    <span>Email Address *</span>
+                    <input type="email" data-field="email" placeholder="you@example.com" required>
+                  </label>
+                </div>
+                <label>
+                  <span>Phone Number *</span>
+                  <input type="tel" data-field="phone" placeholder="(555) 123-4567" required>
+                </label>
+              </div>
+              <div class="step-pane hidden" data-step="2">
+                <label>
+                  <span>Street Address *</span>
+                  <input type="text" data-field="streetAddress" placeholder="123 Main Street" required>
+                </label>
+                <div class="form-grid">
+                  <label>
+                    <span>City *</span>
+                    <input type="text" data-field="city" placeholder="Enter city" required>
+                  </label>
+                  <label>
+                    <span>State *</span>
+                    <select data-field="state" required>
+                      <option value="">Select state</option>
+                      <option value="CA">California</option>
+                      <option value="NY">New York</option>
+                      <option value="TX">Texas</option>
+                      <option value="FL">Florida</option>
+                    </select>
+                  </label>
+                </div>
+                <label>
+                  <span>ZIP Code *</span>
+                  <input type="text" data-field="zipCode" placeholder="12345" required>
+                </label>
+              </div>
+              <div class="step-pane hidden" data-step="3">
+                <label>
+                  <span>License Type *</span>
+                  <select data-field="licenseType" required>
+                    <option value="">Select license type</option>
+                    <option value="new">New License</option>
+                    <option value="renewal">Renewal</option>
+                    <option value="replacement">Replacement</option>
+                    <option value="upgrade">Upgrade</option>
+                  </select>
+                </label>
+                <label>
+                  <span>Previous License Number</span>
+                  <input type="text" data-field="previousLicense" placeholder="Enter previous license number">
+                </label>
+                <div class="callout">Please ensure all information matches your official documents to avoid delays.</div>
+              </div>
+              <div class="step-pane hidden" data-step="4">
+                <div class="documents">
+                  <article class="document-item">
+                    <div>
+                      <strong>Identity Proof *</strong>
+                      <p>Passport, Birth Certificate, or National ID.</p>
+                    </div>
+                    <button type="button" class="btn btn-solid btn-small" data-doc="identityProof">Upload Document</button>
+                  </article>
+                  <article class="document-item">
+                    <div>
+                      <strong>Address Proof *</strong>
+                      <p>Utility bill or bank statement (within 3 months).</p>
+                    </div>
+                    <button type="button" class="btn btn-solid btn-small" data-doc="addressProof">Upload Document</button>
+                  </article>
+                  <article class="document-item">
+                    <div>
+                      <strong>Passport Photo *</strong>
+                      <p>Recent passport-sized photograph.</p>
+                    </div>
+                    <button type="button" class="btn btn-solid btn-small" data-doc="photoUpload">Upload Document</button>
+                  </article>
+                </div>
+                <div class="callout callout--alt">All documents must be clear, legible, and under 5MB in PDF, JPG, or PNG format.</div>
+              </div>
+              <div class="step-pane hidden" data-step="5">
+                <div class="review-grid">
+                  <article>
+                    <h3>Personal Information</h3>
+                    <p><span data-summary="fullName">Name not provided</span></p>
+                    <p><span data-summary="dob">Date of birth not provided</span></p>
+                    <p><span data-summary="email">Email not provided</span></p>
+                    <p><span data-summary="phone">Phone not provided</span></p>
+                  </article>
+                  <article>
+                    <h3>Address</h3>
+                    <p><span data-summary="streetAddress">Street not provided</span></p>
+                    <p><span data-summary="cityState">City, State, ZIP not provided</span></p>
+                  </article>
+                  <article>
+                    <h3>License Details</h3>
+                    <p><span data-summary="licenseType">Type not selected</span></p>
+                    <p><span data-summary="previousLicense">Previous license not provided</span></p>
+                  </article>
+                </div>
+                <div class="callout callout--success">
+                  <strong>Review carefully.</strong> Once submitted, you will receive a confirmation email with your application reference number.
+                </div>
+              </div>
+              <div class="application-actions">
+                <button type="button" class="btn btn-outline" data-action="back">Back</button>
+                <button type="button" class="btn btn-solid" data-action="next">Continue</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+      <section id="about-page" class="page-section" data-page="about">
+        <div class="hero hero-about">
+          <div class="hero__overlay"></div>
+          <div class="container hero__content">
+            <div class="hero__tag">About Us</div>
+            <h1>Serving the Community with Excellence</h1>
+            <p>The Department of Motor Vehicles License Services Portal is dedicated to providing accessible, efficient, and secure licensing services to all citizens.</p>
+          </div>
+        </div>
+        <section class="section-block section--alt">
+          <div class="container values-grid">
+            <article class="value-card">
+              <h3>Our Mission</h3>
+              <p>To provide efficient, accessible, and reliable driver's license services to all citizens while maintaining the highest standards of safety and compliance.</p>
+            </article>
+            <article class="value-card">
+              <h3>Customer Focus</h3>
+              <p>We prioritize user experience and accessibility, making government services simple and convenient for everyone.</p>
+            </article>
+            <article class="value-card">
+              <h3>Excellence</h3>
+              <p>Committed to delivering exceptional service quality and maintaining the highest professional standards in all our operations.</p>
+            </article>
+            <article class="value-card">
+              <h3>Security</h3>
+              <p>Your personal information is protected with state-of-the-art security measures and strict privacy protocols.</p>
+            </article>
+          </div>
+        </section>
+        <section class="section-block stats-section">
+          <div class="container stats-grid">
+            <article>
+              <strong>500K+</strong>
+              <span>Applications Processed</span>
+            </article>
+            <article>
+              <strong>98%</strong>
+              <span>Satisfaction Rate</span>
+            </article>
+            <article>
+              <strong>7-10</strong>
+              <span>Days Processing</span>
+            </article>
+            <article>
+              <strong>24/7</strong>
+              <span>Online Support</span>
+            </article>
+          </div>
+        </section>
+        <section class="section-block">
+          <div class="container contact-grid">
+            <div>
+              <h2>Get in Touch</h2>
+              <p>Have questions? Our team is here to help you with any inquiries about driver's license services.</p>
+              <div class="contact-cards">
+                <article>
+                  <strong>Office Address</strong>
+                  <p>123 Government Plaza<br>Suite 100<br>State Capital, ST 12345</p>
+                </article>
+                <article>
+                  <strong>Phone</strong>
+                  <p>Main: (555) 123-4567<br>Toll-Free: 1-800-DMV-HELP</p>
+                </article>
+                <article>
+                  <strong>Email</strong>
+                  <p>support@dmvservices.gov<br>info@dmvservices.gov</p>
+                </article>
+                <article>
+                  <strong>Office Hours</strong>
+                  <p>Mon-Fri: 8:00 AM - 5:00 PM<br>Sat: 9:00 AM - 2:00 PM</p>
+                </article>
+              </div>
+            </div>
+            <article class="contact-form-card">
+              <h3>Send Us a Message</h3>
+              <p>Fill out the form below and we'll get back to you within 24 hours.</p>
+              <form id="contact-form">
+                <div class="form-grid">
+                  <label>
+                    <span>First Name *</span>
+                    <input type="text" name="firstName" required>
+                  </label>
+                  <label>
+                    <span>Last Name *</span>
+                    <input type="text" name="lastName" required>
+                  </label>
+                </div>
+                <label>
+                  <span>Email Address *</span>
+                  <input type="email" name="email" required>
+                </label>
+                <label>
+                  <span>Phone Number</span>
+                  <input type="tel" name="phone">
+                </label>
+                <label>
+                  <span>Subject *</span>
+                  <input type="text" name="subject" required>
+                </label>
+                <label>
+                  <span>Message *</span>
+                  <textarea name="message" rows="4" required></textarea>
+                </label>
+                <button type="submit" class="btn btn-solid">Send Message</button>
+              </form>
+            </article>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <div class="logo-text">
+            <strong>DMV Services</strong>
+            <small>License Portal</small>
+          </div>
+          <p>Official government portal for driver's license services. Fast, secure, and reliable.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><button type="button" class="text-link" data-target="home">Home</button></li>
+            <li><button type="button" class="text-link" data-target="services">Services</button></li>
+            <li><button type="button" class="text-link" data-target="theory-test">Theory Test</button></li>
+            <li><button type="button" class="text-link" data-target="application">Apply Now</button></li>
+            <li><button type="button" class="text-link" data-target="about">About</button></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <p>(555) 123-4567<br>support@dmvservices.gov</p>
+          <p>123 Government Plaza, Suite 100</p>
+        </div>
+        <div>
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Accessibility</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Department of Motor Vehicles. All rights reserved.</p>
+        <p>This is an official government website.</p>
+      </div>
+    </footer>
+  </div>
+  <script src="js/script.js" defer></script>
+</body>
+</html>
